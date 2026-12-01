@@ -1,5 +1,5 @@
 +++
-title = "Aktuelles"
+title = "News"
 description = "Praxisnotizen, technische Deep Dives und konkrete Hilfestellungen rund um datenschutzfreundliche, lokale KI."
 +++
 

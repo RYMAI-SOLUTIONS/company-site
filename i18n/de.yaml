@@ -68,7 +68,7 @@ newsBackToNews:
 newsNoArticles:
     other: "Noch keine Beiträge. Schauen Sie bald wieder vorbei."
 newsTags:
-    other: "Schlagwörter"
+    other: "Tags"
 newsPrevious:
     other: "Neuere"
 newsNext:
@@ -84,9 +84,9 @@ mainNavigation:
 languageNavigation:
     other: "Sprache"
 menuNews:
-    other: "Aktuelles"
+    other: "News"
 menuTags:
-    other: "Schlagwörter"
+    other: "Tags"
 
 #
 # Menu
